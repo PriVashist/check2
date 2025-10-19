@@ -1,2 +1,2 @@
 # check2
-learning clone command in gtit
+learning clone command in git
